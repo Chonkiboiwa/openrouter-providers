@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-11-29T12:18:08Z",
+  "generated_at": "2026-11-29T12:20:27Z",
   "source": {
    "models": "https://openrouter.ai/api/v1/models",
    "endpoints": "https://openrouter.ai/api/v1/models/{id}/endpoints",
@@ -19,7 +19,7 @@
    "models_with_effective": 439,
    "models_with_arena": 126,
    "effective_enabled": true,
-   "fetch_seconds": 26.9
+   "fetch_seconds": 9.6
   }
  },
  "models": [
@@ -3449,7 +3449,7 @@
      "context": 1048576,
      "quantization": "fp8",
      "uptime_1d": 99.9290276792051,
-     "uptime_30m": 96.15384615384616,
+     "uptime_30m": 96.29629629629629,
      "latency_30m": null,
      "is_free": false
     },
@@ -12443,7 +12443,7 @@
      "total_tokens": 205966541,
      "context": 1048576,
      "quantization": "fp8",
-     "uptime_1d": 97.11538461538461,
+     "uptime_1d": 97.1291866028708,
      "uptime_30m": 100,
      "latency_30m": null,
      "is_free": false
@@ -12461,7 +12461,7 @@
      "total_tokens": 853798531,
      "context": 1048576,
      "quantization": "fp8",
-     "uptime_1d": 77.68595041322314,
+     "uptime_1d": 78.13765182186235,
      "uptime_30m": null,
      "latency_30m": null,
      "is_free": false
@@ -12497,7 +12497,7 @@
      "total_tokens": 853798531,
      "context": 1048576,
      "quantization": "fp8",
-     "uptime_1d": 84.67966573816156,
+     "uptime_1d": 84.89010989010988,
      "uptime_30m": 100,
      "latency_30m": null,
      "is_free": false
@@ -12732,7 +12732,7 @@
      "total_tokens": 346074230,
      "context": 1048576,
      "quantization": "fp8",
-     "uptime_1d": 99.75247524752476,
+     "uptime_1d": 99.75429975429975,
      "uptime_30m": 100,
      "latency_30m": null,
      "is_free": false
@@ -12822,7 +12822,7 @@
      "total_tokens": null,
      "context": 1048576,
      "quantization": "fp8",
-     "uptime_1d": 99.04912836767036,
+     "uptime_1d": 99.04761904761905,
      "uptime_30m": 93.10344827586206,
      "latency_30m": null,
      "is_free": false
@@ -12840,7 +12840,7 @@
      "total_tokens": null,
      "context": 1000000,
      "quantization": "unknown",
-     "uptime_1d": 96.96969696969697,
+     "uptime_1d": 97.14285714285714,
      "uptime_30m": null,
      "latency_30m": null,
      "is_free": false
@@ -18021,8 +18021,8 @@
      "total_tokens": 853212827,
      "context": 262144,
      "quantization": "fp8",
-     "uptime_1d": 98.58557284299859,
-     "uptime_30m": 83.33333333333334,
+     "uptime_1d": 98.51485148514851,
+     "uptime_30m": 86.66666666666667,
      "latency_30m": null,
      "is_free": false
     },
@@ -18310,7 +18310,7 @@
      "total_tokens": null,
      "context": 1048576,
      "quantization": "fp4",
-     "uptime_1d": 99.90706319702602,
+     "uptime_1d": 99.90671641791045,
      "uptime_30m": 100,
      "latency_30m": null,
      "is_free": false
@@ -18328,7 +18328,7 @@
      "total_tokens": null,
      "context": 1048576,
      "quantization": "fp4",
-     "uptime_1d": 98.57482185273159,
+     "uptime_1d": 98.56630824372759,
      "uptime_30m": 100,
      "latency_30m": null,
      "is_free": false
@@ -21901,7 +21901,7 @@
    "agentic": null,
    "arena_rank": null,
    "arena": null,
-   "default_provider": "Google AI Studio",
+   "default_provider": "Google",
    "provider_count": 9,
    "providers": [
     {
@@ -21938,8 +21938,7 @@
      "uptime_1d": 100,
      "uptime_30m": 100,
      "latency_30m": null,
-     "is_free": false,
-     "is_default": true
+     "is_free": false
     },
     {
      "provider": "Google AI Studio",
@@ -22029,7 +22028,8 @@
      "uptime_1d": 100,
      "uptime_30m": 100,
      "latency_30m": null,
-     "is_free": false
+     "is_free": false,
+     "is_default": true
     },
     {
      "provider": "Google Vertex (2)",
@@ -28208,8 +28208,8 @@
      "total_tokens": 4574413,
      "context": 1050000,
      "quantization": "unknown",
-     "uptime_1d": 15.384615384615385,
-     "uptime_30m": 0,
+     "uptime_1d": 20,
+     "uptime_30m": null,
      "latency_30m": null,
      "is_free": false
     },
@@ -34703,8 +34703,8 @@
      "total_tokens": 2559362750,
      "context": 1050000,
      "quantization": "unknown",
-     "uptime_1d": 99.44444444444444,
-     "uptime_30m": 73.33333333333333,
+     "uptime_1d": 99.375,
+     "uptime_30m": 70,
      "latency_30m": null,
      "is_free": false
     },
@@ -41044,7 +41044,7 @@
     "instruction": 99,
     "longer": 104
    },
-   "default_provider": "Modal",
+   "default_provider": "Together",
    "provider_count": 3,
    "providers": [
     {
@@ -41063,7 +41063,8 @@
      "uptime_1d": 100,
      "uptime_30m": 100,
      "latency_30m": null,
-     "is_free": false
+     "is_free": false,
+     "is_default": true
     },
     {
      "provider": "Together",
@@ -41099,8 +41100,7 @@
      "uptime_1d": 100,
      "uptime_30m": 100,
      "latency_30m": null,
-     "is_free": false,
-     "is_default": true
+     "is_free": false
     }
    ]
   },
@@ -45534,7 +45534,7 @@
      "total_tokens": 55294759,
      "context": 1000000,
      "quantization": "unknown",
-     "uptime_1d": 99.88465974625143,
+     "uptime_1d": 99.88518943742825,
      "uptime_30m": 100,
      "latency_30m": null,
      "is_free": false,
